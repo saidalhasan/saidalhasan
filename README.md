@@ -47,6 +47,12 @@ I am a mufti and educator at **Markazud Durus Al Islamia**, Dhaka, working at th
 
 colorlab.com.bd · sraboniakash.com · dammamscraps.com · testis.xyz
 
+## Selected client work
+
+Websites I have built and manage for clients:
+
+[qawmiyouthclub.com](https://qawmiyouthclub.com) · [qawmiyouthclub.org](https://qawmiyouthclub.org) · [iqirat.org](https://iqirat.org) · [saadsaifullahmadani.com](https://saadsaifullahmadani.com) · [fununbd.com](https://fununbd.com) · [hisbul.com](https://hisbul.com) · [rijwanrafiqi.com](https://rijwanrafiqi.com) · [lenspey.com](https://lenspey.com) · [lenspey.net](https://lenspey.net) · [technocastles.com](https://technocastles.com) · [akashghosh.com](https://akashghosh.com) · [sampanmart.com](https://sampanmart.com) · [sampangroup.com.bd](https://sampangroup.com.bd) · [safayatproperties.com](https://safayatproperties.com) · [sabacleaningcontracting.com](https://sabacleaningcontracting.com) · [thecancerworld.com](https://thecancerworld.com) · [emamuddin.com](https://emamuddin.com) · [haahmed.com](https://haahmed.com) · [hasanshamim.com](https://hasanshamim.com)
+
 ## Featured projects
 
 - **[Digital Attendance and Class Score System](https://github.com/saidalhasan/Digital-Attendance-and-Class-Score-System)** — attendance and class score management for institute classes
