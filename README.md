@@ -30,25 +30,21 @@ I am a mufti and educator at **Markazud Durus Al Islamia**, Dhaka, working at th
 
 **Islamic education & publishing**
 
-[fatawashami.com](https://fatawashami.com) · [durusbd.com](https://durusbd.com) · [durus.bd](https://durus.bd) · [adarshanari.com](https://adarshanari.com) · insafpub.com · fatawatahmid.com
+[fatawashami.com](https://fatawashami.com) · [durusbd.com](https://durusbd.com) · [durus.bd](https://durus.bd) · [adarshanari.com](https://adarshanari.com)
 
 **News & media**
 
-[rahbar24.com](https://rahbar24.com) · [insaf24.com](https://insaf24.com) · [awaaz24.com](https://awaaz24.com) · [arabsens.com](https://arabsens.com)
+[rahbar24.com](https://rahbar24.com) · [insaf24.com](https://insaf24.com)
 
 **Hosting & business**
 
-[host-bd.com](https://host-bd.com) · [yahyagulf.net](https://yahyagulf.net) · [durus.us](https://durus.us) · bloodsbd.com · hayamart.net · hayaamart.com · rigmaster.shop · sahlan.com.bd
-
-**Archive**
-
-colorlab.com.bd · sraboniakash.com · dammamscraps.com · testis.xyz
+[host-bd.com](https://host-bd.com) · [yahyagulf.net](https://yahyagulf.net) · [durus.us](https://durus.us) · bloodsbd.com
 
 ## Selected client work
 
 Websites I have built and manage for clients:
 
-[qawmiyouthclub.com](https://qawmiyouthclub.com) · [qawmiyouthclub.org](https://qawmiyouthclub.org) · [iqirat.org](https://iqirat.org) · [saadsaifullahmadani.com](https://saadsaifullahmadani.com) · [fununbd.com](https://fununbd.com) · [hisbul.com](https://hisbul.com) · [rijwanrafiqi.com](https://rijwanrafiqi.com) · [lenspey.com](https://lenspey.com) · [lenspey.net](https://lenspey.net) · [technocastles.com](https://technocastles.com) · [akashghosh.com](https://akashghosh.com) · [sampanmart.com](https://sampanmart.com) · [sampangroup.com.bd](https://sampangroup.com.bd) · [safayatproperties.com](https://safayatproperties.com) · [sabacleaningcontracting.com](https://sabacleaningcontracting.com) · [thecancerworld.com](https://thecancerworld.com) · [emamuddin.com](https://emamuddin.com) · [haahmed.com](https://haahmed.com) · [hasanshamim.com](https://hasanshamim.com)
+[qawmiyouthclub.com](https://qawmiyouthclub.com) · [qawmiyouthclub.org](https://qawmiyouthclub.org) · [iqirat.org](https://iqirat.org) · [saadsaifullahmadani.com](https://saadsaifullahmadani.com) · [fununbd.com](https://fununbd.com) · [hisbul.com](https://hisbul.com) · [rijwanrafiqi.com](https://rijwanrafiqi.com) · [lenspey.com](https://lenspey.com) · [lenspey.net](https://lenspey.net)
 
 ## Featured projects
 
