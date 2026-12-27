@@ -29,6 +29,24 @@ I am a mufti and educator at **Markazud Durus Al Islamia**, Dhaka, working at th
 | [মারকাযুদ দুরুস — Markazud Durus](https://durusbd.com) | Higher education and fiqh–fatwa research institute in Dhaka |
 | [মাসিক আদর্শ নারী — Adarsha Nari](https://adarshanari.com) | A long-running Islamic magazine for women and family |
 
+## All my domains
+
+**Islamic education & publishing**
+
+[fatawashami.com](https://fatawashami.com) · [durusbd.com](https://durusbd.com) · [durus.bd](https://durus.bd) · [adarshanari.com](https://adarshanari.com) · insafpub.com · fatawatahmid.com
+
+**News & media**
+
+[rahbar24.com](https://rahbar24.com) · [insaf24.com](https://insaf24.com) · [awaaz24.com](https://awaaz24.com) · [arabsens.com](https://arabsens.com)
+
+**Hosting & business**
+
+[host-bd.com](https://host-bd.com) · [yahyagulf.net](https://yahyagulf.net) · [durus.us](https://durus.us) · bloodsbd.com · hayamart.net · hayaamart.com · rigmaster.shop · sahlan.com.bd
+
+**Archive**
+
+colorlab.com.bd · sraboniakash.com · dammamscraps.com · testis.xyz
+
 ## Featured projects
 
 - **[Digital Attendance and Class Score System](https://github.com/saidalhasan/Digital-Attendance-and-Class-Score-System)** — attendance and class score management for institute classes
