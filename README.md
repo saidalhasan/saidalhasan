@@ -1,16 +1,57 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**saidalhasan/saidalhasan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Assalamu Alaikum, I'm Saeed Al Hasan
 
-Here are some ideas to get you started:
+### Mufti · Educator · Builder of Islamic education technology
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Website](https://img.shields.io/badge/Website-durusbd.com-0E5A3C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://durusbd.com)
+[![Fatawa Shami](https://img.shields.io/badge/Fatawa_Shami-fatawashami.com-B8860B?style=for-the-badge&logo=bookstack&logoColor=white)](https://fatawashami.com)
+[![YouTube](https://img.shields.io/badge/YouTube-@Durusbd-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Durusbd)
+[![Facebook](https://img.shields.io/badge/Facebook-said.al.hasan-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/said.al.hasan)
+
+**Dhaka, Bangladesh** · **Markazud Durus Al Islamia**
+
+</div>
+
+---
+
+## About me
+
+I am a mufti and educator at **Markazud Durus Al Islamia**, Dhaka, working at the meeting point of classical Islamic scholarship and modern technology. I build and maintain digital platforms that preserve authentic knowledge and make it reachable for students and readers everywhere.
+
+> জ্ঞান সংরক্ষণ ও শিক্ষা বিস্তারে প্রযুক্তির ব্যবহার
+
+## What I'm building
+
+| Platform | What it is |
+|---|---|
+| [ফাতাওয়া শামী — Fatawa Shami](https://fatawashami.com) | A growing archive of researched fatwas, published daily with full references |
+| [মারকাযুদ দুরুস — Markazud Durus](https://durusbd.com) | Higher education and fiqh–fatwa research institute in Dhaka |
+| [মাসিক আদর্শ নারী — Adarsha Nari](https://adarshanari.com) | A long-running Islamic magazine for women and family |
+
+## Featured projects
+
+- **[Digital Attendance and Class Score System](https://github.com/saidalhasan/Digital-Attendance-and-Class-Score-System)** — attendance and class score management for institute classes
+- **[Messenger Electron](https://github.com/saidalhasan/messenger-electron)** — a lightweight desktop app for Facebook Messenger
+
+## Tools I work with
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+
+## Connect
+
+- Website: [durusbd.com](https://durusbd.com)
+- Email: durusbd@gmail.com
+- Facebook: [facebook.com/said.al.hasan](https://facebook.com/said.al.hasan)
+- YouTube: [@Durusbd](https://www.youtube.com/@Durusbd)
+
+<div align="center">
+
+*Knowledge preserved, technology in service of learning.*
+
+</div>
