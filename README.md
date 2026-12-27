@@ -4,10 +4,7 @@
 
 ### Mufti · Educator · Builder of Islamic education technology
 
-[![Website](https://img.shields.io/badge/Website-durusbd.com-0E5A3C?style=for-the-badge&logo=googlechrome&logoColor=white)](https://durusbd.com)
-[![Fatawa Shami](https://img.shields.io/badge/Fatawa_Shami-fatawashami.com-B8860B?style=for-the-badge&logo=bookstack&logoColor=white)](https://fatawashami.com)
-[![YouTube](https://img.shields.io/badge/YouTube-@Durusbd-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Durusbd)
-[![Facebook](https://img.shields.io/badge/Facebook-said.al.hasan-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/said.al.hasan)
+**[🌐 Website](https://durusbd.com) · [📚 Fatawa Shami](https://fatawashami.com) · [▶️ YouTube](https://www.youtube.com/@Durusbd) · [Facebook](https://facebook.com/said.al.hasan)**
 
 **Dhaka, Bangladesh** · **Markazud Durus Al Islamia**
 
